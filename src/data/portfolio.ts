@@ -46,6 +46,26 @@ export type Project = {
 
 export const projects: Project[] = [
   {
+    title: "3B4Gold — Gold Prices in Egypt",
+    description: {
+      en: "A bilingual Arabic/English web app that tracks gold prices in Egypt: gram prices for 24, 21 and 18 karat and the gold pound in EGP, plus the ounce in USD and Bitcoin, with a built-in calculator, last-update time, dark/light mode and a fully responsive layout. Also available as an Android app.",
+      ar: "تطبيق ويب ثنائي اللغة (عربي/إنجليزي) لمتابعة أسعار الذهب في مصر: أسعار الجرام لعيارات 24 و21 و18 والجنيه الذهب بالجنيه المصري، بالإضافة إلى الأوقية بالدولار والبيتكوين، مع حاسبة مدمجة وعرض وقت آخر تحديث ووضع داكن/فاتح وتصميم متجاوب بالكامل. متوفر أيضاً كتطبيق أندرويد.",
+    },
+    tags: ["JavaScript", "Responsive Design", "Vercel", "Android APK"],
+    live: "https://gold-egypt-web.vercel.app/",
+    accent: "from-yellow-400/20 via-amber-400/10 to-orange-500/20",
+  },
+  {
+    title: "Legal Aid Case Manager",
+    description: {
+      en: "A case management system for lawyers: cases with numbers, sessions, procedures and deadlines, email reminders, encrypted client data, admin-approved lawyer accounts, and one-click Word/PDF document drafting. Runs as a web app with Android and Windows versions.",
+      ar: "نظام لإدارة قضايا المحاماة: تسجيل القضايا بأرقامها وجلساتها وإجراءاتها ومواعيدها، مع تذكير بالبريد الإلكتروني وتشفير بيانات العملاء وحسابات محامين تُعتمد من المدير، وإنشاء مستندات Word/PDF بضغطة واحدة. يعمل كتطبيق ويب مع نسختي أندرويد وويندوز.",
+    },
+    tags: ["Google Apps Script", "Google Sheets", "Encryption", "Android", "Windows"],
+    live: "https://script.google.com/macros/s/AKfycbwC3QMCngOEmlzxg5HH9C5MgfnoWDAifj-X2xYKXIed8KhAGrrVEg3YKgu-aLVNPBl-6w/exec",
+    accent: "from-blue-400/20 via-indigo-400/10 to-slate-500/20",
+  },
+  {
     title: "E-Commerce Platform",
     description: {
       en: "An e-commerce web app built with Next.js and React, with credentials sign-in through NextAuth and a focus on performance and clean code.",
