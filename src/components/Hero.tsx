@@ -7,7 +7,7 @@ import { personal, skills } from "../data/portfolio";
 import { MdDevices } from "react-icons/md";
 
 export default function Hero() {
-  const { t, theme, toggleTheme, lang, toggleLang } = useApp();
+  const { t, theme, toggleTheme, lang } = useApp();
 
   return (
     <section
@@ -41,13 +41,15 @@ export default function Hero() {
           </a>
           <p className="min-w-0 flex-1 truncate text-center text-sm font-bold sm:text-xl">React.js Developer</p>
           <div className="flex shrink-0 items-center gap-1.5">
-            <button
-              onClick={toggleLang}
+            <a
+              href={lang === "en" ? "/ar" : "/en"}
+              hrefLang={lang === "en" ? "ar" : "en"}
+              aria-label={lang === "en" ? "Switch language to Arabic" : "Switch language to English"}
               className="inline-flex items-center gap-1.5 rounded-lg px-2.5 py-2 text-xs font-semibold text-ink-700 hover:bg-ink-100 dark:text-ink-200 dark:hover:bg-white/5 transition"
             >
               <Globe className="h-4 w-4" />
               <span>{lang === "en" ? "AR" : "EN"}</span>
-            </button>
+            </a>
             <button
               onClick={toggleTheme}
               aria-label={t.nav.toggleTheme}
